@@ -31,7 +31,9 @@ class Solution {
          {
 
             // Candidate is too large
-            if (candidates[i] > target) {
+
+            if (candidates[i] > target)
+             {
                 continue;
             }
 
