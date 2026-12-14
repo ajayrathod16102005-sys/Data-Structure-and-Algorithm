@@ -33,7 +33,9 @@ class Solution {
 
                 // Mark digit as used
                 rows[row][digit] = true;
+
                 cols[col][digit] = true;
+                
                 boxes[box][digit] = true;
             }
         }
