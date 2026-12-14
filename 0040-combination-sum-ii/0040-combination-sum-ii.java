@@ -1,8 +1,10 @@
+
 import java.util.*;
 
 class Solution {
 
     public List<List<Integer>> combinationSum2(int[] candidates, int target)
+     
      {
         List<List<Integer>> result = new ArrayList<>();
 
@@ -10,7 +12,6 @@ class Solution {
         Arrays.sort(candidates);
 
         backtrack(candidates, target, 0, new ArrayList<>(), result);
-
         return result;
     }
 
@@ -22,15 +23,13 @@ class Solution {
 
         // Target achieved
         if (target == 0)
-         {
-            
+         {      
             result.add(new ArrayList<>(current));
             return;
         }
 
         for (int i = start; i < candidates.length; i++)
          {
-
             // Skip duplicate values at the same recursion level
             if (i > start && candidates[i] == candidates[i - 1])
              {
