@@ -4,24 +4,18 @@ class Solution {
         
         if (head == null || head.next == null || k == 0)
          {
-
             return head;
 
         }
 
         // Find length and tail
-
-        int length = 1;
-        
+        int length = 1; 
         ListNode tail = head;
-
         while (tail.next != null) 
         {
             tail = tail.next;
-
             length++;
         }
-
         // Reduce unnecessary rotations
         k %= length;
 
