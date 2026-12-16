@@ -5,14 +5,10 @@ class Solution {
 
         int top = 0;
 
-        int bottom = n - 1;
-        
+        int bottom = n - 1; 
         int left = 0;
-
         int right = n - 1;
-
         int num = 1;
-
         while (top <= bottom && left <= right) {
 
             // Left -> Right
