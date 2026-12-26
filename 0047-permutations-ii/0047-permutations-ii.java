@@ -2,7 +2,9 @@
 import java.util.*;
 
 class Solution {
-    public List<List<Integer>> permuteUnique(int[] nums) {
+
+    public List<List<Integer>> permuteUnique(int[] nums)
+     {
         List<List<Integer>> result = new ArrayList<>();
 
         Arrays.sort(nums);
@@ -13,7 +15,8 @@ class Solution {
     }
 
     void backtrack(int[] nums, List<Integer> current,
-                   boolean[] used, List<List<Integer>> result) {
+                   boolean[] used, List<List<Integer>> result)
+                    {
 
         if (current.size() == nums.length) {
             result.add(new ArrayList<>(current));
