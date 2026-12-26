@@ -19,15 +19,15 @@ class Solution
             String key = new String(chars);
 
             // Create list if key doesn't exist
-            if (!map.containsKey(key)) {
+            if (!map.containsKey(key))
+             {
+
                 map.put(key, new ArrayList<>());
             }
 
             // Add original string
             map.get(key).add(str);
-
-            
-        }
+      }
 
         return new ArrayList<>(map.values());
     }
