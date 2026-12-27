@@ -1,14 +1,10 @@
 class Solution {
     public void flatten(TreeNode root) {
-
-        TreeNode current = root;
-
+      TreeNode current = root;
         while (current != null) {
-
             // If left subtree exists
             if (current.left != null) {
-
-                // Find the rightmost node of left subtree
+                     // Find the rightmost node of left subtree
                 TreeNode predecessor = current.left;
 
                 while (predecessor.right != null)
