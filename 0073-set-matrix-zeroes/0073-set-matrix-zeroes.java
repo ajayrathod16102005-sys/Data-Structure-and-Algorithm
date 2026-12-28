@@ -8,12 +8,15 @@ class Solution {
         boolean firstColZero = false;
 
         // Check if first row contains zero
-        for (int j = 0; j < n; j++) {
-            if (matrix[0][j] == 0) {
+        for (int j = 0; j < n; j++)
+         {
+            if (matrix[0][j] == 0) 
+            {
                 
                 firstRowZero = true;
                 break;
             }
+            
         }
 
         // Check if first column contains zero
