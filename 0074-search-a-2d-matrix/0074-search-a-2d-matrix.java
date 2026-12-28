@@ -18,7 +18,9 @@ class Solution {
 
             int value = matrix[row][col];
 
-            if (value == target) {
+            if (value == target)
+             {
+                
                 return true;
             } 
             else if (value < target) {
