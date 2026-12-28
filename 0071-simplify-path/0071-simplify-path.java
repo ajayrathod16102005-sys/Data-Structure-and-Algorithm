@@ -4,23 +4,15 @@ class Solution {
 
     public String simplifyPath(String path)
      {
-
         Stack<String> stack = new Stack<>();
-
         // Split path using /
         String[] parts = path.split("/");
-
         for (String part : parts) {
-
-            // Ignore empty parts and "."
+     // Ignore empty parts and "."
             if (part.equals("") || part.equals("."))
-             {
-                
+             {  
                 continue;
-
-
             }
-
             // Go to parent directory
             if (part.equals("..")) 
             
